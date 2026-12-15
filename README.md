@@ -1,2 +1,2 @@
 # amelya-releases
-Arquivos das versões da Amelya Agent (baixe pelo site oficial)
+Arquivos das versões da Amelya One (baixe pelo site oficial)
